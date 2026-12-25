@@ -1,9 +1,15 @@
 {
-  "version": "1.0.0",
-  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.0.zip",
+  "version": "1.0.1",
+  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.1.zip",
   "changelog": [
-    "AlterLife v1.0.0 canli guncelleme paketi",
-    "Performans iyilestirmeleri ve hata duzeltmeleri"
+    "Yeni AlterPhone (AlterSepet, AlterNews, AlterTube, Gelen Kutusu, Banka, DarkWeb)",
+    "Detaylı Haber Portalı ve arşiv sistemi (5 kategori)",
+    "YouTuber / Fenomen kariyeri, plaketler ve video kurgu mini oyunu",
+    "Ruhsatlı (21+) ve ruhsatsız silahlar ile taktiksel mafya operasyonları",
+    "Dallanan gelişim ağacı (Yol A/B) ve 8 çapraz sinerji unvanı",
+    "Şarkıcı ve futbolcu mini oyunları ile canlı basın/TV röportajları",
+    "İlişki modalı düzeltmeleri (AP/dönem sınırı, ailede flört kilidi, gerçek çocuk sayısı)",
+    "Ana menüye taşınan 108 kategorili Başarım ve 19 ürünlü Feanor Mağazası"
   ],
   "minNativeVersion": "1.0.0",
   "releasedAt": "2026-12-25"
