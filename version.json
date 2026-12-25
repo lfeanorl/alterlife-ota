@@ -1,6 +1,7 @@
 {
   "version": "1.0.1",
   "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.1.zip",
+  "checksum": "d2b4c99af5a18812bc3c0ff091e07f6e3c668d71fae4a1167827fbe525457add",
   "changelog": [
     "Yeni AlterPhone (AlterSepet, AlterNews, AlterTube, Gelen Kutusu, Banka, DarkWeb)",
     "Detaylı Haber Portalı ve arşiv sistemi (5 kategori)",
