@@ -1,16 +1,15 @@
 {
-  "version": "1.0.1",
-  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.1.zip",
-  "checksum": "d2b4c99af5a18812bc3c0ff091e07f6e3c668d71fae4a1167827fbe525457add",
+  "version": "1.0.2",
+  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.2.zip",
+  "checksum": "0ee852dd4132008914c1ff849a195b270333ef074a6b921c9a13322e800ae903",
   "changelog": [
-    "Yeni AlterPhone (AlterSepet, AlterNews, AlterTube, Gelen Kutusu, Banka, DarkWeb)",
-    "Detaylı Haber Portalı ve arşiv sistemi (5 kategori)",
-    "YouTuber / Fenomen kariyeri, plaketler ve video kurgu mini oyunu",
-    "Ruhsatlı (21+) ve ruhsatsız silahlar ile taktiksel mafya operasyonları",
-    "Dallanan gelişim ağacı (Yol A/B) ve 8 çapraz sinerji unvanı",
-    "Şarkıcı ve futbolcu mini oyunları ile canlı basın/TV röportajları",
-    "İlişki modalı düzeltmeleri (AP/dönem sınırı, ailede flört kilidi, gerçek çocuk sayısı)",
-    "Ana menüye taşınan 108 kategorili Başarım ve 19 ürünlü Feanor Mağazası"
+    "Risk-ödül karar motoru ve 36+ ikilemli, yan etkili yaşam olayı",
+    "16 farklı ölüm senaryosu, hayati tehlike anları ve son saniye kurtuluş seçimleri",
+    "Bebek isimlendirme, düğün/evlilik sözleşmesi (prenup), boşanma davası, vasiyetname ve görsel soy ağacı",
+    "Oynanabilir hapishane hayatı, 3 aşamalı kaçış simülasyonu ve kaçak hayat/sahte kimlik",
+    "Siyaset, seçim kampanyası, 3 turluk canlı TV tartışması mini oyunu ve devlet yönetimi masası",
+    "Lüks emlak imparatorluğu, VIP partiler ve milyarder NPC rakipli canlı müzayedeler",
+    "5 kişilik özel kadro (Koruma, Avukat, Menajer, Muhasebeci, Dedektif), evcil hayvanlar ve hipodrom at yarışı"
   ],
   "minNativeVersion": "1.0.0",
   "releasedAt": "2026-12-25"
