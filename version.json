@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.0.zip",
+  "changelog": [
+    "AlterLife v1.0.0 canli guncelleme paketi",
+    "Performans iyilestirmeleri ve hata duzeltmeleri"
+  ],
+  "minNativeVersion": "1.0.0",
+  "releasedAt": "2026-12-25"
+}
