@@ -1,16 +1,16 @@
 {
-  "version": "1.0.2",
-  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.2.zip",
-  "checksum": "0ee852dd4132008914c1ff849a195b270333ef074a6b921c9a13322e800ae903",
+  "version": "1.0.3",
+  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.3.zip",
+  "checksum": "da44debd222169f9a07aa894a75e950f526be656821a9ae771acad06d1b5266e",
   "changelog": [
-    "Risk-ödül karar motoru ve 36+ ikilemli, yan etkili yaşam olayı",
-    "16 farklı ölüm senaryosu, hayati tehlike anları ve son saniye kurtuluş seçimleri",
-    "Bebek isimlendirme, düğün/evlilik sözleşmesi (prenup), boşanma davası, vasiyetname ve görsel soy ağacı",
-    "Oynanabilir hapishane hayatı, 3 aşamalı kaçış simülasyonu ve kaçak hayat/sahte kimlik",
-    "Siyaset, seçim kampanyası, 3 turluk canlı TV tartışması mini oyunu ve devlet yönetimi masası",
-    "Lüks emlak imparatorluğu, VIP partiler ve milyarder NPC rakipli canlı müzayedeler",
-    "5 kişilik özel kadro (Koruma, Avukat, Menajer, Muhasebeci, Dedektif), evcil hayvanlar ve hipodrom at yarışı"
+    "Sıfırdan Şirket Kurma (7 sektör), departman/moral/ürün/rakip yönetimi ve Borsa Terminalinde canlı Halka Arz (IPO)",
+    "3–6 yıla yayılan, önceki seçimleri hatırlayıp dallanan 10 çok aşamalı hikaye zinciri",
+    "Öğrenci/çalışma vizesi, Altın Pasaport (Çifte Vatandaşlık), kaçak sınır geçişi ve sahte kimlik/yüz değiştirme",
+    "Ülke bazlı dinamik enflasyon, ekonomik şoklar, otomatik servet denetimi ve prosedürel Web Audio ses/titreşim motoru",
+    "12 Senaryo Meydan Okuması (canlı kontrol listesi, FP ödülü ve özel profil çerçeveleri)",
+    "Paylaşılabilir çizgi roman tarzı PNG Hayat Özeti / Mezar Taşı ve Kariyer Kartı (0 TL istemci tarafı)",
+    "Tam İngilizce dil desteği (TR/EN anlık ve kalıcı dil seçicisi)"
   ],
   "minNativeVersion": "1.0.0",
-  "releasedAt": "2026-12-25"
+  "releasedAt": "2026-12-31"
 }
