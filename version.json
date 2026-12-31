@@ -1,15 +1,11 @@
 {
-  "version": "1.0.3",
-  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.0.3.zip",
-  "checksum": "da44debd222169f9a07aa894a75e950f526be656821a9ae771acad06d1b5266e",
+  "version": "1.1.1",
+  "bundleUrl": "https://lfeanorl.github.io/alterlife-ota/bundles/alterlife-v1.1.1.zip",
+  "checksum": "f190d9cec7a8b26f04a7f1c2cf947a9a7cc36ef36f671190d75dff6fb074c16e",
   "changelog": [
-    "Sıfırdan Şirket Kurma (7 sektör), departman/moral/ürün/rakip yönetimi ve Borsa Terminalinde canlı Halka Arz (IPO)",
-    "3–6 yıla yayılan, önceki seçimleri hatırlayıp dallanan 10 çok aşamalı hikaye zinciri",
-    "Öğrenci/çalışma vizesi, Altın Pasaport (Çifte Vatandaşlık), kaçak sınır geçişi ve sahte kimlik/yüz değiştirme",
-    "Ülke bazlı dinamik enflasyon, ekonomik şoklar, otomatik servet denetimi ve prosedürel Web Audio ses/titreşim motoru",
-    "12 Senaryo Meydan Okuması (canlı kontrol listesi, FP ödülü ve özel profil çerçeveleri)",
-    "Paylaşılabilir çizgi roman tarzı PNG Hayat Özeti / Mezar Taşı ve Kariyer Kartı (0 TL istemci tarafı)",
-    "Tam İngilizce dil desteği (TR/EN anlık ve kalıcı dil seçicisi)"
+    "Siberpunk 2099: Başlangıç köken seçimi, adım adım hedef rehberi, tüm stat ve butonlarda anlaşılır açıklamalar, Siber-Pazar (Deck/Silah/Spinner/Katman Evleri), implant destekli 3 turlu Siber-Arena ve Dinamik Şehir Krizleri",
+    "22 yeni risk-ödül etiketli 2099 yaşam olayı, tıklanabilir ? stat açıklama balonları ve üst barda tek tık Rehber çekmecesi",
+    "v1.1.0 Siberpunk 2099 kayıtları için tam geriye dönük Save Migration ve %100 TR/EN yerelleştirme"
   ],
   "minNativeVersion": "1.0.0",
   "releasedAt": "2026-12-31"
